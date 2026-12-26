@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" role="img" aria-label="通用底座架構圖">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#55635B"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F6B5C"/></marker></defs>
+<rect width="800" height="460" fill="#FFFFFF"/>
+<path d="M595 62V36H335V60" fill="none" stroke="#0F6B5C" stroke-width="2.5" marker-end="url(#g)"/>
+<text x="465" y="26" text-anchor="middle" font-size="18" fill="#0F6B5C" font-weight="700">沒過就帶著問題重做</text>
+<rect x="18" y="62" width="114" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="75.0" y="94" text-anchor="middle" font-size="24" font-weight="800" fill="#16211C">感知</text><text x="75.0" y="120" text-anchor="middle" font-size="18" fill="#16211C">收下輸入</text><text x="75.0" y="146" text-anchor="middle" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">INTAKE</text>
+<path d="M132 110H147" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="148" y="62" width="114" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="205.0" y="94" text-anchor="middle" font-size="24" font-weight="800" fill="#16211C">檢索</text><text x="205.0" y="120" text-anchor="middle" font-size="18" fill="#16211C">找出依據</text><text x="205.0" y="146" text-anchor="middle" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">INTAKE</text>
+<path d="M262 110H277" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="278" y="62" width="114" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="335.0" y="94" text-anchor="middle" font-size="24" font-weight="800" fill="#16211C">規劃</text><text x="335.0" y="120" text-anchor="middle" font-size="18" fill="#16211C">排出步驟</text><text x="335.0" y="146" text-anchor="middle" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">PLAN</text>
+<path d="M392 110H407" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="408" y="62" width="114" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="465.0" y="94" text-anchor="middle" font-size="24" font-weight="800" fill="#16211C">執行</text><text x="465.0" y="120" text-anchor="middle" font-size="18" fill="#16211C">呼叫工具</text><text x="465.0" y="146" text-anchor="middle" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">ACT</text>
+<path d="M522 110H537" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="538" y="62" width="114" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="595.0" y="94" text-anchor="middle" font-size="24" font-weight="800" fill="#16211C">驗證</text><text x="595.0" y="120" text-anchor="middle" font-size="18" fill="#16211C">對照依據</text><text x="595.0" y="146" text-anchor="middle" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">VERIFY</text>
+<path d="M652 110H667" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="668" y="62" width="114" height="96" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="2"/>
+<text x="725.0" y="94" text-anchor="middle" font-size="24" font-weight="800" fill="#FFFFFF">交付</text><text x="725.0" y="120" text-anchor="middle" font-size="18" fill="#FFFFFF">答案＋出處</text><text x="725.0" y="146" text-anchor="middle" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#FFFFFF">DELIVER</text>
+<rect x="18" y="194" width="244" height="60" fill="#FFFFFF" stroke="#B42318" stroke-width="2"/><text x="140.0" y="220" text-anchor="middle" font-size="20" font-weight="800" fill="#B42318">拒絕 REFUSE</text><text x="140.0" y="244" text-anchor="middle" font-size="18" fill="#16211C">任何一步都可以停下來</text>
+<rect x="343.0" y="194" width="439.0" height="60" fill="#F2C14E"/><text x="562.5" y="220" text-anchor="middle" font-size="20" font-weight="800" fill="#16211C">回問 ASK</text><text x="562.5" y="244" text-anchor="middle" font-size="18" fill="#16211C">任何一步缺資訊或等核准：先存檔，回答後接著做</text>
+<path d="M450 158V192" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/><path d="M480 194V160" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M75 158V192M205 158V192" stroke="#B42318" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<text x="18" y="290" font-size="18" font-weight="700" fill="#55635B">貫穿全程的四個零件</text>
+<rect x="18" y="302" width="764" height="32" fill="#E3EDE7"/><rect x="18" y="302" width="6" height="32" fill="#0F6B5C"/><text x="40" y="325" font-size="20" font-weight="800" fill="#16211C">權限</text><text x="104" y="324.5" font-size="18" fill="#16211C">誰可以做什麼，沒寫到的一律拒絕</text><text x="768" y="324" text-anchor="end" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">access.py</text>
+<rect x="18" y="340" width="764" height="32" fill="#E3EDE7"/><rect x="18" y="340" width="6" height="32" fill="#0F6B5C"/><text x="40" y="363" font-size="20" font-weight="800" fill="#16211C">防護</text><text x="104" y="362.5" font-size="18" fill="#16211C">輸入、工具、輸出各檢查一次</text><text x="768" y="362" text-anchor="end" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">guard.py</text>
+<rect x="18" y="378" width="764" height="32" fill="#E3EDE7"/><rect x="18" y="378" width="6" height="32" fill="#0F6B5C"/><text x="40" y="401" font-size="20" font-weight="800" fill="#16211C">軌跡</text><text x="104" y="400.5" font-size="18" fill="#16211C">每一步寫一筆，被改過查得出來</text><text x="768" y="400" text-anchor="end" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">trace.py</text>
+<rect x="18" y="416" width="764" height="32" fill="#E3EDE7"/><rect x="18" y="416" width="6" height="32" fill="#0F6B5C"/><text x="40" y="439" font-size="20" font-weight="800" fill="#16211C">評測</text><text x="104" y="438.5" font-size="18" fill="#16211C">同一份題庫，逐層打開來比較</text><text x="768" y="438" text-anchor="end" font-size="17" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">evals.py</text>
+</svg>

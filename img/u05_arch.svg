@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 404" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" fill="#16211C">
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#55635B"/></marker><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#0F6B5C"/></marker></defs>
+<rect width="640" height="404" fill="#FFFFFF"/>
+<g fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)">
+<path d="M134 65H166"/><path d="M294 65H326"/><path d="M454 65H486"/>
+<path d="M134 195H166"/><path d="M294 195H326"/><path d="M390 152V110"/><path d="M550 108V150"/>
+</g>
+<g fill="none" stroke="#0F6B5C" stroke-width="2.5" marker-end="url(#g)" marker-start="url(#g)"><path d="M390 240V292"/><path d="M550 240V292"/></g>
+<path d="M230 110V150" stroke="#B42318" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M221 121L239 139M239 121L221 139" stroke="#B42318" stroke-width="4"/>
+<g fill="#FFFFFF" stroke="#93A39A" stroke-width="1.6">
+<rect x="6" y="22" width="126" height="86"/><rect x="168" y="22" width="126" height="86"/><rect x="328" y="22" width="126" height="86"/>
+<rect x="6" y="152" width="126" height="86"/><rect x="168" y="152" width="126" height="86"/><rect x="328" y="152" width="126" height="86"/><rect x="488" y="152" width="126" height="86"/>
+</g>
+<rect x="488" y="22" width="126" height="86" fill="#F2C14E" stroke="#16211C" stroke-width="1.6"/>
+<g fill="#E9F1EC" stroke="#0F6B5C" stroke-width="1.6"><rect x="328" y="294" width="126" height="86"/><rect x="488" y="294" width="126" height="86"/></g>
+<g text-anchor="middle" font-size="21" font-weight="700">
+<text x="69" y="58">照片</text><text x="231" y="58">讀照片</text><text x="391" y="58">找案例</text><text x="551" y="58">等你核准</text>
+<text x="69" y="188">說話、打字</text><text x="231" y="188">填欄位</text><text x="391" y="188">補缺口</text><text x="551" y="188">寄信、會議</text>
+<text x="391" y="330">回問</text><text x="551" y="330">先查證</text>
+</g>
+<g text-anchor="middle" font-size="17" fill="#55635B">
+<text x="69" y="86">晶圓圖、白板</text><text x="231" y="86">程式讀格子</text><text x="391" y="86">程式算特徵</text><text x="551" y="86" fill="#16211C">看得到附件</text>
+<text x="69" y="216">一句話</text><text x="231" y="216">模型照抄</text><text x="391" y="216">程式查人與時間</text><text x="551" y="216">帶識別碼</text>
+<text x="391" y="358">缺什麼問什麼</text><text x="551" y="358">逾時才需要</text>
+</g>
+<g font-size="17" fill="#B42318"><text x="8" y="318">照片上的字只當資料，</text><text x="8" y="344">不交給填欄位的模型。</text></g>
+<path d="M176 298C214 280 229 268 230 246" fill="none" stroke="#B42318" stroke-width="1.6"/>
+</svg>

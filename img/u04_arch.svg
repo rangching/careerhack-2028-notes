@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" role="img" aria-label="AI 分析師架構圖">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#55635B"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F6B5C"/></marker></defs>
+<rect width="800" height="460" fill="#FFFFFF"/>
+<rect x="18" y="28" width="136" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="86.0" y="60" text-anchor="middle" font-size="23" font-weight="800" fill="#16211C">看懂問句</text>
+<text x="86.0" y="86" text-anchor="middle" font-size="18" font-weight="400" fill="#16211C">模型挑名稱</text>
+<text x="86.0" y="112" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">planner.py</text>
+<rect x="175" y="28" width="136" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="243.0" y="60" text-anchor="middle" font-size="23" font-weight="800" fill="#16211C">編譯查詢</text>
+<text x="243.0" y="86" text-anchor="middle" font-size="18" font-weight="400" fill="#16211C">程式寫 SQL</text>
+<text x="243.0" y="112" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">compile.py</text>
+<path d="M154 76H173" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="332" y="28" width="136" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="400.0" y="60" text-anchor="middle" font-size="23" font-weight="800" fill="#16211C">唯讀執行</text>
+<text x="400.0" y="86" text-anchor="middle" font-size="18" font-weight="400" fill="#16211C">算出數字</text>
+<text x="400.0" y="112" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">DuckDB</text>
+<path d="M311 76H330" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="489" y="28" width="136" height="96" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="557.0" y="60" text-anchor="middle" font-size="23" font-weight="800" fill="#16211C">檢查解讀</text>
+<text x="557.0" y="86" text-anchor="middle" font-size="18" font-weight="400" fill="#16211C">誰該注意</text>
+<text x="557.0" y="112" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">insight.py</text>
+<path d="M468 76H487" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="646" y="28" width="136" height="96" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="2"/>
+<text x="714.0" y="60" text-anchor="middle" font-size="23" font-weight="800" fill="#FFFFFF">交付</text>
+<text x="714.0" y="86" text-anchor="middle" font-size="18" font-weight="400" fill="#FFFFFF">答案＋出處</text>
+<text x="714.0" y="112" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#FFFFFF">topic.py</text>
+<path d="M625 76H644" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="18" y="164" width="293" height="60" fill="#F2C14E"/>
+<text x="164" y="190" text-anchor="middle" font-size="20" font-weight="800" fill="#16211C">回問 ASK</text>
+<text x="164" y="214" text-anchor="middle" font-size="18" font-weight="400" fill="#16211C">有一個詞聽不懂，就先問</text>
+<path d="M86 124V162" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="332" y="164" width="450" height="60" fill="#FFFFFF" stroke="#B42318" stroke-width="2"/>
+<text x="557" y="190" text-anchor="middle" font-size="20" font-weight="800" fill="#B42318">拿掉洞察</text>
+<text x="557" y="214" text-anchor="middle" font-size="18" font-weight="400" fill="#16211C">數字對不回資料列，或點錯對象，就不寫</text>
+<path d="M557 124V162" fill="none" stroke="#B42318" stroke-width="2" marker-end="url(#a)"/>
+<text x="18" y="258" text-anchor="start" font-size="18" font-weight="700" fill="#55635B">兩份定義，所有問題共用</text>
+<rect x="18" y="270" width="764" height="36" fill="#E3EDE7"/><rect x="18" y="270" width="6" height="36" fill="#0F6B5C"/>
+<text x="40" y="295" text-anchor="start" font-size="20" font-weight="800" fill="#16211C">語意層</text>
+<text x="124" y="294.5" text-anchor="start" font-size="18" font-weight="400" fill="#16211C">每個指標一份公式、同義詞與預設條件</text>
+<text x="768" y="294" text-anchor="end" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">semantic.yaml</text>
+<rect x="18" y="312" width="764" height="36" fill="#E3EDE7"/><rect x="18" y="312" width="6" height="36" fill="#0F6B5C"/>
+<text x="40" y="337" text-anchor="start" font-size="20" font-weight="800" fill="#16211C">本體</text>
+<text x="124" y="336.5" text-anchor="start" font-size="18" font-weight="400" fill="#16211C">工廠裡有什麼、怎麼相連，決定能不能切分</text>
+<text x="768" y="336" text-anchor="end" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">ontology.yaml</text>
+<text x="18" y="382" text-anchor="start" font-size="18" font-weight="700" fill="#55635B">經驗要過關才生效</text>
+<rect x="18.0" y="394" width="96" height="46" fill="#FFFFFF" stroke="#0F6B5C" stroke-width="2"/>
+<text x="66.0" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#16211C">錯題</text>
+<rect x="141.6" y="394" width="96" height="46" fill="#FFFFFF" stroke="#0F6B5C" stroke-width="2"/>
+<text x="189.6" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#16211C">提案</text>
+<path d="M114.0 417H139.6" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="265.2" y="394" width="96" height="46" fill="#FFFFFF" stroke="#0F6B5C" stroke-width="2"/>
+<text x="313.2" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#16211C">審核</text>
+<path d="M237.6 417H263.2" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="388.8" y="394" width="130" height="46" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="2"/>
+<text x="453.8" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">回歸測試</text>
+<path d="M361.2 417H386.8" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="546.4" y="394" width="96" height="46" fill="#FFFFFF" stroke="#0F6B5C" stroke-width="2"/>
+<text x="594.4" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#16211C">生效</text>
+<path d="M518.8 417H544.4" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="670.0" y="394" width="112" height="46" fill="#FFFFFF" stroke="#0F6B5C" stroke-width="2"/>
+<text x="726.0" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#16211C">可撤回</text>
+<path d="M642.4 417H668.0" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+</svg>

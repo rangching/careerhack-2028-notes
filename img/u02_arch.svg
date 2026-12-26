@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" role="img" aria-label="小模型家教架構圖">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#55635B"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F6B5C"/></marker></defs>
+<rect width="800" height="460" fill="#FFFFFF"/>
+<rect x="18" y="66" width="132" height="104" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="84.0" y="100" text-anchor="middle" font-size="23" font-weight="800"  fill="#16211C">講義</text>
+<text x="84.0" y="127" text-anchor="middle" font-size="18" font-weight="400"  fill="#16211C">找出 2 段</text>
+<text x="84.0" y="155" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">docs/</text>
+<path d="M84.0 48V64" stroke="#0F6B5C" stroke-width="2"/>
+<rect x="67.0" y="30" width="34" height="18" rx="9" fill="#0F6B5C"/><circle cx="92.0" cy="39" r="6" fill="#fff"/>
+<rect x="176" y="66" width="132" height="104" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="242.0" y="100" text-anchor="middle" font-size="23" font-weight="800"  fill="#16211C">拆解</text>
+<text x="242.0" y="127" text-anchor="middle" font-size="18" font-weight="400"  fill="#16211C">先列步驟</text>
+<text x="242.0" y="155" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">plan()</text>
+<path d="M242.0 48V64" stroke="#0F6B5C" stroke-width="2"/>
+<rect x="225.0" y="30" width="34" height="18" rx="9" fill="#0F6B5C"/><circle cx="250.0" cy="39" r="6" fill="#fff"/>
+<rect x="334" y="66" width="132" height="104" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="2"/>
+<text x="400.0" y="100" text-anchor="middle" font-size="23" font-weight="800"  fill="#FFFFFF">推導</text>
+<text x="400.0" y="127" text-anchor="middle" font-size="18" font-weight="400"  fill="#FFFFFF">模型寫解法</text>
+<text x="400.0" y="155" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#FFFFFF">draft()</text>
+<rect x="492" y="66" width="132" height="104" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="558.0" y="100" text-anchor="middle" font-size="23" font-weight="800"  fill="#16211C">工具</text>
+<text x="558.0" y="127" text-anchor="middle" font-size="18" font-weight="400"  fill="#16211C">程式算數字</text>
+<text x="558.0" y="155" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">calc()</text>
+<path d="M558.0 48V64" stroke="#0F6B5C" stroke-width="2"/>
+<rect x="541.0" y="30" width="34" height="18" rx="9" fill="#0F6B5C"/><circle cx="566.0" cy="39" r="6" fill="#fff"/>
+<rect x="650" y="66" width="132" height="104" fill="#F5F7F4" stroke="#0F6B5C" stroke-width="2"/>
+<text x="716.0" y="100" text-anchor="middle" font-size="23" font-weight="800"  fill="#16211C">驗證</text>
+<text x="716.0" y="127" text-anchor="middle" font-size="18" font-weight="400"  fill="#16211C">重算取多數</text>
+<text x="716.0" y="155" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">elect()</text>
+<path d="M716.0 48V64" stroke="#0F6B5C" stroke-width="2"/>
+<rect x="699.0" y="30" width="34" height="18" rx="9" fill="#0F6B5C"/><circle cx="724.0" cy="39" r="6" fill="#fff"/>
+<path d="M150 118H174" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M308 118H332" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M466 118H490" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M624 118H648" fill="none" stroke="#55635B" stroke-width="2" marker-end="url(#a)"/>
+<text x="400.0" y="48" text-anchor="middle" font-size="18" font-weight="700"  fill="#55635B">永遠開著</text>
+<path d="M716 170V206H242V173" fill="none" stroke="#B42318" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="330" y="190" width="300" height="32" fill="#fff"/>
+<text x="480" y="212" text-anchor="middle" font-size="18" font-weight="700"  fill="#B42318">沒有兩次相同，就再算（最多 3 次）</text>
+<text x="18" y="262" text-anchor="start" font-size="20" font-weight="800"  fill="#16211C">證明是誰的功勞</text>
+<text x="182" y="262" text-anchor="start" font-size="18" font-weight="400"  fill="#55635B">同一個模型、同一份題目，只換開關</text>
+<rect x="18" y="280" width="173" height="104" fill="#E3EDE7"/><rect x="18" y="280" width="173" height="5" fill="#0F6B5C"/>
+<text x="104.5" y="314" text-anchor="middle" font-size="21" font-weight="800"  fill="#16211C">題庫</text>
+<text x="104.5" y="342" text-anchor="middle" font-size="17" font-weight="400"  fill="#16211C">60 題，兩種算法驗算</text>
+<text x="104.5" y="369" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">cases.jsonl</text>
+<path d="M191 332H213" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="215" y="280" width="173" height="104" fill="#E3EDE7"/><rect x="215" y="280" width="173" height="5" fill="#0F6B5C"/>
+<text x="301.5" y="314" text-anchor="middle" font-size="21" font-weight="800"  fill="#16211C">16 種組合</text>
+<text x="301.5" y="342" text-anchor="middle" font-size="17" font-weight="400"  fill="#16211C">逐題記錄全部過程</text>
+<text x="301.5" y="369" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">run_eval.py</text>
+<path d="M388 332H410" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="412" y="280" width="173" height="104" fill="#E3EDE7"/><rect x="412" y="280" width="173" height="5" fill="#0F6B5C"/>
+<text x="498.5" y="314" text-anchor="middle" font-size="21" font-weight="800"  fill="#16211C">判分器</text>
+<text x="498.5" y="342" text-anchor="middle" font-size="17" font-weight="400"  fill="#16211C">只看數值對不對</text>
+<text x="498.5" y="369" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">scoring.py</text>
+<path d="M585 332H607" fill="none" stroke="#0F6B5C" stroke-width="2" marker-end="url(#g)"/>
+<rect x="609" y="280" width="173" height="104" fill="#E3EDE7"/><rect x="609" y="280" width="173" height="5" fill="#0F6B5C"/>
+<text x="695.5" y="314" text-anchor="middle" font-size="21" font-weight="800"  fill="#16211C">統計</text>
+<text x="695.5" y="342" text-anchor="middle" font-size="17" font-weight="400"  fill="#16211C">區間、救回、弄壞</text>
+<text x="695.5" y="369" text-anchor="middle" font-size="16" font-weight="400" font-family="'JetBrains Mono',Menlo,Consolas,monospace" fill="#55635B">stats.py</text>
+<rect x="18" y="402" width="764" height="42" fill="#F2C14E"/>
+<text x="400" y="430" text-anchor="middle" font-size="20" font-weight="800"  fill="#16211C">結論一定同時報：正確率、區間、呼叫次數、秒數</text>
+</svg>
