@@ -9,9 +9,9 @@ window.SERIES_PLAYLIST = ""; // 系列播放清單網址（公開或不公開後
 window.SERIES_TRAILER = "";  // 系列前導片 ID（延續型系列）
 
 window.VIDEO_LINKS = {
-  u01: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u02: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u03: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u04: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u05: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" }
+  u01: { youtube: "V4tw_YqmamA", mp4: "", duration: "13:19", sections: [63, 153.4, 238.4, 328.9, 422.3, 505.8, 602.5, 676.9], noVoice: "", short: "" },
+  u02: { youtube: "DI699hmYX8c", mp4: "", duration: "15:09", sections: [63.8, 131.5, 203.1, 270.2, 344.9, 416.5, 490.6, 572, 644.4], noVoice: "", short: "" },
+  u03: { youtube: "Sfsgm3etOjY", mp4: "", duration: "14:39", sections: [65.5, 137.1, 233, 329.5, 397.6, 468.7, 574.6, 655.3, 744.1], noVoice: "", short: "" },
+  u04: { youtube: "lOWO5tzSEKI", mp4: "", duration: "14:07", sections: [59.2, 161.4, 236.8, 322.2, 455.9, 532.9, 607.6, 689.3], noVoice: "", short: "" },
+  u05: { youtube: "had_LickjNI", mp4: "", duration: "14:06", sections: [50, 114.9, 201.2, 273.7, 334.4, 426.9, 533.9, 609.1, 691.9, 748.6], noVoice: "", short: "" }
 };
